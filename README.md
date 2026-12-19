@@ -2,9 +2,12 @@
 
 一个零依赖的静态个人作品集，用来展示两个项目案例与 GitHub 上的课程实验：
 
+- **线上地址**：https://suky77.github.io/
 - 首页：个人定位、两个项目概览、工作方法、关于、代码与实验。
 - 案例 01：[专业交换 · 遇见你](projects/zhuanjiao.html)。
 - 案例 02：[TapTap Game Jam](projects/taptap.html)。
+
+后续更新时，在 `portfolio-site/` 内修改并提交到 `main` 分支，推送到 `origin main` 后 GitHub Pages 会自动重建；不需要其他部署操作。
 
 ## 技术说明
 
